@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MortonPlazmer", "MortonPlazmer\MortonPlazmer.csproj", "{9BEE5816-9838-4D50-B957-06C394B8404C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9BEE5816-9838-4D50-B957-06C394B8404C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9BEE5816-9838-4D50-B957-06C394B8404C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9BEE5816-9838-4D50-B957-06C394B8404C}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{9BEE5816-9838-4D50-B957-06C394B8404C}.Debug|x64.ActiveCfg = Debug|x64
+		{9BEE5816-9838-4D50-B957-06C394B8404C}.Debug|x64.Build.0 = Debug|x64
+		{9BEE5816-9838-4D50-B957-06C394B8404C}.Debug|x64.Deploy.0 = Debug|x64
+		{9BEE5816-9838-4D50-B957-06C394B8404C}.Debug|x86.ActiveCfg = Debug|x86
+		{9BEE5816-9838-4D50-B957-06C394B8404C}.Debug|x86.Build.0 = Debug|x86
+		{9BEE5816-9838-4D50-B957-06C394B8404C}.Debug|x86.Deploy.0 = Debug|x86
+		{9BEE5816-9838-4D50-B957-06C394B8404C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9BEE5816-9838-4D50-B957-06C394B8404C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9BEE5816-9838-4D50-B957-06C394B8404C}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{9BEE5816-9838-4D50-B957-06C394B8404C}.Release|x64.ActiveCfg = Release|x64
+		{9BEE5816-9838-4D50-B957-06C394B8404C}.Release|x64.Build.0 = Release|x64
+		{9BEE5816-9838-4D50-B957-06C394B8404C}.Release|x64.Deploy.0 = Release|x64
+		{9BEE5816-9838-4D50-B957-06C394B8404C}.Release|x86.ActiveCfg = Release|x86
+		{9BEE5816-9838-4D50-B957-06C394B8404C}.Release|x86.Build.0 = Release|x86
+		{9BEE5816-9838-4D50-B957-06C394B8404C}.Release|x86.Deploy.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CF94071E-60C6-4C72-9B94-1802D3AFD217}
+	EndGlobalSection
+EndGlobal
